@@ -17,7 +17,7 @@ sudo ifconfig wlan0 mode monitor
 This should drop your wlan0 device into monitor mode. Now start `tshark` with filter to only collect probe requests:
 ```
 # tshark -i <device_name> -n -I -l subtype probereq [|]
-tshark -i wlan0 -n -l subtype probereq
+tshark -i wlan0 -n -I -l subtype probereq
 ```
 
 Here the `-n` flag tells tshark disable network object name resolution (such as hostname, TCP and UDP port names), `-I` tells tshark to use monitor mode, and the `-l` flag line buffers `stdout` so that each stream represents one packet. More info about tshark [here](https://www.wireshark.org/docs/man-pages/tshark.html).
