@@ -1,3 +1,13 @@
+## JSON Probe Packet Standard
+
+Here is a mock-up standard to represent probe requests as JSON
+
+```json
+{
+
+}
+```
+
 ## Receive Probe Requests with Tshark
 
 Make sure that your wireless card is up using `ifconfig`. If it is not then you can bring it up with:
