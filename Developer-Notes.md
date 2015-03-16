@@ -1,4 +1,4 @@
-## Static Webserver with Nodejs
+## Static Webserver with Node.js
 
 Install Nodejs from <https://nodejs.org/>. Then, from inside the `node/` folder you must install the [Node Module](https://www.npmjs.com/) dependencies used for this project using the Node Package Manager (`npm`). To install these dependencies (which are listed in `package.json`) run:
 
@@ -13,6 +13,8 @@ node server.js
 ```
 
 Your node server should now be statically serving the content from the `public` folder (`../public` relative to where you have probably run the `node server.js` command from).
+
+To view this content visit `http://localhost:3000`.
 
 ## JSON Probe Packet Standard
 
