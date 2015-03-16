@@ -4,8 +4,23 @@ Here is a mock-up standard to represent probe requests as JSON
 
 ```json
 {
-
+	"mac": "b4:9f:ea:9c:d6:45",
+	"ssid": "My Wifi Network",
+	"timestamp": 1410715640579
 }
+
+
+{
+	"b4:9f:ea:9c:d6:45": {
+		"lastSeen": 1410715640579,
+		"timesSeen": 4,
+		"knownNetworks":[
+			"HOME-NET",
+			"Starbucks"
+		]
+	}
+}
+
 ```
 
 ## Receive Probe Requests with Tshark
