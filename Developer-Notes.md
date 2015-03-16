@@ -54,7 +54,7 @@ Next, set the device in monitor mode:
 
 ```
 # sudo ifconfig <device_name> mode monitor
-sudo ifconfig wlan0 mode monitor
+sudo iwconfig wlan0 mode monitor
 ```
 
 This should drop your wlan0 device into monitor mode. Now start `tshark` with filter to only collect probe requests:
