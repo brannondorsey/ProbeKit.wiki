@@ -1,3 +1,18 @@
+## Filters
+
+```json
+
+var filter = {
+    manufacturer: ["00:00:00", "00:00:01"],
+    networks: ["xfinitywifi", "home-net"],
+    time: {
+        to: 1426981365152,
+        from: 1426981765152
+    }
+}
+
+```
+
 ## Live Demo!
 
 ![](http://brannondorsey.com/hidden/github_images/butterflies_live_demo.png)
