@@ -3,7 +3,7 @@
 Below are miscellaneous notes and various findings from attempts to batch download data from [Wigle.net](https://wigle.net). The website has an undocumented and unsupported API that allows registered users to query their database using an HTTP/REST style api and receive JSON results. Results seem to be limited per day/per search (haven't quite figured this out yet).
 
 A somewhat out of date (although potentially fully functional) API Wigle.net reference exists here:
-<https://wigle.net/phpbb/viewtopic.php?t=1376>
+<http://www5.musatcha.com/musatcha/computers/wigleapi.htm>
 
 JIGLE (A Java Wigle.net client) is available for download from this page:
 <https://wigle.net/tools>
@@ -19,7 +19,7 @@ The above method is fairly "janky", however I have successfully used TomThumbUK'
 
 ## CURL Download
 
-Pulling code from the wigle2kml.sh script it is trivial to query the [Wigle.net API](https://wigle.net/phpbb/viewtopic.php?t=1376) which returns a max of 10,001 results per request (and often takes over a minute to return the respond).
+Pulling code from the wigle2kml.sh script it is trivial to query the [Wigle.net API](http://www5.musatcha.com/musatcha/computers/wigleapi.htm) which returns a max of 10,001 results per request (and often takes over a minute to return the respond).
 
 1. Login and save the session cookie
 
@@ -40,4 +40,3 @@ Results are returned in a tilde-delimited list (wtf) that can easily be converte
 ```bash
 cat results.txt | sed "s/~/,/g" > results.txt
 ```
-
