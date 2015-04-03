@@ -17,3 +17,27 @@ The above method is fairly "janky", however I have successfully used TomThumbUK'
 
 [Here is a small batch download](http://brannondorsey.com/files/wigle_networks_1-5000.json) (14MB) I scraped using a custom nodejs scraper tool I whipped out that is similar to [wigle.js](https://github.com/brutalhonesty/wigle.js) or [wigle-api](https://github.com/nfvs/wigle-api). This data was downloaded an combined from <https://wigle.net/api/v1/jsonSearch>.
 
+## CURL Download
+
+Pulling code from the wigle2kml.sh script it is trivial to query the [Wigle.net API](https://wigle.net/phpbb/viewtopic.php?t=1376) which returns a max of 10,001 results per request (and often takes over a minute to return the respond).
+
+1. Login and save the session cookie
+
+```bash
+# perhaps we should set noexpire=on
+curl -s -c cookie.txt -d "credential_0=USERNAME&credential_1=PASSWORD&noexpire=off" https://wigle.net/gps/gps/GPSDB/login/
+```
+
+2. Query the API
+
+```bash
+# see API reference for all perameters
+curl -b cookie.txt -o results.txt "https://wigle.net/gpsopen/gps/GPSDB/confirmquery?longrange1=LONGRANGE1&longrange2=LONGRANGE2&latrange1=LATRANGE1&latrange2=LATRANGE2&simple=true"
+```
+
+Results are returned in a tilde-delimited list (wtf) that can easily be converted to a CSV on the command line with `sed`
+
+```bash
+cat results.txt | sed "s/~/,/g" > results.txt
+```
+
