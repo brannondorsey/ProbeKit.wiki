@@ -1,3 +1,5 @@
+**This page now serves as a historic set of notes about the Wigle.net database and SHOULD NOT be used with this project. A description of the working Wigle.net batch download method used with the ProbeRequestCollectorsKit can be found on this wiki page.**
+
 # Scraping the Wigle.net Database
 
 Below are miscellaneous notes and various findings from attempts to batch download data from [Wigle.net](https://wigle.net). The website has an undocumented and unsupported API that allows registered users to query their database using an HTTP/REST style api and receive JSON results. Results seem to be limited per day/per search (haven't quite figured this out yet).
